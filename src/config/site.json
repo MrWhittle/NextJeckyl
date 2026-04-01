@@ -1,0 +1,11 @@
+{
+  "title": "Multi-Page Next.js Site",
+  "description": "A responsive multi-page site with TypeScript and Tailwind CSS",
+  "author": "Your Name",
+  "email": "your.email@example.com",
+  "url": "https://mrwhittle.github.io",
+  "social": {
+    "twitter": "yourusername",
+    "github": "yourusername"
+  }
+}
