@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: MrWhittle/jeckylTest
+  repo: MrWhittle/NextJeckyl
   branch: main
 
 media_folder: /public/uploads
