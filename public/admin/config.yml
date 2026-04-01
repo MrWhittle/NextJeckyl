@@ -3,7 +3,7 @@ backend:
   repo: MrWhittle/NextJeckyl
   branch: main
 
-media_folder: /public/uploads
+media_folder: public/uploads
 public_folder: /uploads
 
 collections:
